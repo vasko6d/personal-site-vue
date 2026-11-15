@@ -167,14 +167,14 @@ const specialAreaCases: Record<string, SpecialAreaCase> = {
 
 export interface RawAscent {
   area: string
-  areaSlug: string
-  areaName?: string
+  areaSlug: string | null
+  areaName?: string | null
   cragName: string
   cragSlug: string
   sectorSlug: string
   zlaggableName: string
   zlaggableSlug: string
-  countrySlug: string
+  countrySlug: string | null
   date: string
   difficulty: string
   comment: string | null
@@ -298,10 +298,14 @@ export function vScale(grade: StatKey): string {
   return 'V' + grade
 }
 
-export function kebabToCap(str: string): string {
+// 8a.nu exports occasionally have null slugs (e.g. a crag with no linked
+// country/area), so tolerate missing input instead of crashing the page.
+export function kebabToCap(str: string | null | undefined, fallback = 'Unknown'): string {
+  if (!str) return fallback
   return str
     .split('-')
-    .map((w) => w[0]!.toUpperCase() + w.substr(1))
+    .filter((w) => w.length > 0)
+    .map((w) => w[0]!.toUpperCase() + w.substring(1))
     .join(' ')
 }
 
@@ -428,7 +432,7 @@ export function preprocessAscent(ascent: RawAscent, climber: string): ProcessedA
   // Correct Area and Sub Area
   let areaSlug = ascent.areaSlug
   if (ascent.areaName) {
-    const special = specialAreaCases[ascent.areaSlug]
+    const special = ascent.areaSlug ? specialAreaCases[ascent.areaSlug] : undefined
     if (special) {
       processedAscent.destination = special.name
       processedAscent.area = special.name
