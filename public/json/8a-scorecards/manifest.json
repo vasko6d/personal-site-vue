@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-11-08T20:43:36.152Z",
+  "generatedAt": "2026-11-15T22:01:47.079Z",
   "scorecards": [
     {
       "userSlug": "aden-parker",
       "userName": "Aden Parker",
       "userAvatar": "https://d3byf4kaqtov0k.cloudfront.net/p/gallery/thumb/5gacrxou.png",
       "file": "aden-parker.json",
-      "totalAscents": 3463,
-      "mostRecentAscentDate": "2026-10-10T12:00:00+00:00",
+      "totalAscents": 3469,
+      "mostRecentAscentDate": "2026-11-08T12:00:00+00:00",
       "oldestAscentDate": "2015-12-15T00:00:00+00:00",
       "hardestAscent": {
         "difficulty": "8A+",
         "zlaggableName": "Eclipse",
         "date": "2021-04-23T12:00:00+00:00"
       },
-      "fileLastModified": "2026-11-08T20:43:06.340Z"
+      "fileLastModified": "2026-11-15T22:00:59.215Z"
     },
     {
       "userSlug": "bernd-alznurmouth",
@@ -81,15 +81,15 @@
       "userName": "大 师兄",
       "userAvatar": "https://d3byf4kaqtov0k.cloudfront.net/p/gallery/thumb/tgkuapkv.webp",
       "file": "da-shi-xiong.json",
-      "totalAscents": 572,
-      "mostRecentAscentDate": "2025-11-09T12:00:00+00:00",
+      "totalAscents": 586,
+      "mostRecentAscentDate": "2026-11-11T12:00:00+00:00",
       "oldestAscentDate": "2015-11-04T00:00:00+00:00",
       "hardestAscent": {
         "difficulty": "7C+",
         "zlaggableName": "Paper Teenager",
         "date": "2018-01-05T12:00:00+00:00"
       },
-      "fileLastModified": "2026-08-02T04:25:16.430Z"
+      "fileLastModified": "2026-11-15T22:01:06.685Z"
     },
     {
       "userSlug": "david-vasko",
@@ -104,22 +104,22 @@
         "zlaggableName": "Sans Soleil",
         "date": "2024-12-27T12:00:00+00:00"
       },
-      "fileLastModified": "2026-11-08T20:43:23.676Z"
+      "fileLastModified": "2026-11-15T22:01:23.092Z"
     },
     {
       "userSlug": "dirk-irector",
       "userName": "Chad Haarmed",
       "userAvatar": "https://d3byf4kaqtov0k.cloudfront.net/p/gallery/thumb/33043.jpg",
       "file": "dirk-irector.json",
-      "totalAscents": 730,
-      "mostRecentAscentDate": "2026-07-25T12:00:00+00:00",
+      "totalAscents": 734,
+      "mostRecentAscentDate": "2026-11-10T12:00:00+00:00",
       "oldestAscentDate": "2010-07-30T00:00:00+00:00",
       "hardestAscent": {
         "difficulty": "8A+",
         "zlaggableName": "A Scanner Darkly",
         "date": "2020-02-29T00:00:00+00:00"
       },
-      "fileLastModified": "2026-08-02T04:25:28.507Z"
+      "fileLastModified": "2026-11-15T22:01:29.866Z"
     },
     {
       "userSlug": "fanny-dong",
@@ -141,15 +141,15 @@
       "userName": "hal ford",
       "userAvatar": "https://d3byf4kaqtov0k.cloudfront.net/p/gallery/thumb/ynkxhuyl.webp",
       "file": "hal-ford-vnro0.json",
-      "totalAscents": 524,
-      "mostRecentAscentDate": "2026-11-07T12:00:00+00:00",
+      "totalAscents": 527,
+      "mostRecentAscentDate": "2026-11-12T12:00:00+00:00",
       "oldestAscentDate": "2018-02-24T12:00:00+00:00",
       "hardestAscent": {
         "difficulty": "8A+",
         "zlaggableName": "Barefoot on Sacred Ground",
         "date": "2026-01-09T12:00:00+00:00"
       },
-      "fileLastModified": "2026-11-08T20:43:29.157Z"
+      "fileLastModified": "2026-11-15T22:01:34.886Z"
     },
     {
       "userSlug": "ishmael-matinyman",
@@ -216,15 +216,15 @@
       "userName": "Marcus LaCavera",
       "userAvatar": "https://d1ffqbcmevre4q.cloudfront.net/avatar_default.png",
       "file": "marcus-lacavera-vxm76.json",
-      "totalAscents": 745,
-      "mostRecentAscentDate": "2026-10-31T12:00:00+00:00",
+      "totalAscents": 749,
+      "mostRecentAscentDate": "2026-11-10T12:00:00+00:00",
       "oldestAscentDate": "2015-12-15T00:00:00+00:00",
       "hardestAscent": {
         "difficulty": "8A+",
         "zlaggableName": "The Mandala",
         "date": "2020-02-13T00:00:00+00:00"
       },
-      "fileLastModified": "2026-11-08T20:43:33.858Z"
+      "fileLastModified": "2026-11-15T22:01:42.684Z"
     },
     {
       "userSlug": "munin-agzag",
